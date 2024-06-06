@@ -1,4 +1,4 @@
-Documentación de Diseño
+Documentación de Proyecto
 
 Proyecto IV: MymicroRESTAurant
 
