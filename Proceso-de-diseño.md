@@ -14,5 +14,4 @@ Lo primero a destacar es que una aplicación de microservicios no requiere un bu
 
 Por otra parte de forma particular en el proyecto, en su línea evolutiva respecto al anterior, la cantidad de restaurantes aumenta, por lo que tanto el almacenamiento, el acceso y la visualización de la información cambia, dado que ahora la base de datos debe considerar estos nuevos datos (incluso una nueva tabla de restaurante), asociarlos tanto a los usuarios como a las reservaciones y ocultar lo que sea privado (por ejemplo, no todos los administradores deberían tener la capacidad de accesar a las reservaciones de otros restaurantes).
 
-Por último, el proyecto tiene un amplia orientación hacia la seguridad, por lo que los siguientes protocolos serán tomados en cuenta:
  
