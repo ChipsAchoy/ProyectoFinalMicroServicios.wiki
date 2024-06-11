@@ -30,7 +30,7 @@ Un JWT se compone de tres partes separadas por puntos (.):
 * Signature: Se utiliza para verificar que el mensaje no ha sido alterado. Se crea combinando el encabezado y la carga útil con una clave secreta usando el algoritmo especificado en el encabezado.
 
 ### Ejemplo de Estructura
-** xxxxx.yyyyy.zzzzz **
+**xxxxx.yyyyy.zzzzz**
 
 * **Header: { "alg": "HS256", "typ": "JWT" }**
 * **Payload: { "sub": "1234567890", "name": "John Doe", "iat": 1516239022 }**
