@@ -20,6 +20,18 @@ Cada mensaje se cifra utilizando una clave única. Esta clave puede ser generada
 En nuestra aplicación, MLE se utiliza para cifrar el mensaje JSON en sí, mientras que el contenido interior es cifrado por AES. Al cifrar cada mensaje de manera individual, garantizamos que la información permanece segura y privada, incluso en caso de intercepción. Este enfoque es esencial para cumplir con los estándares de seguridad y privacidad en un entorno digital cada vez más interconectado.
 
 # Seguridad de la Comunicación
-
-
 ## JSON Web Tokens (JWT)
+Los JSON Web Tokens son un estándar abierto (RFC 7519) para la creación de tokens de acceso que permiten la autenticación y autorización seguras en aplicaciones web. Los JWT son compactos, auto-contenidos y pueden ser usados en varios contextos, especialmente en autenticación entre cliente y servidor. 
+
+### Estructura de un JWT
+Un JWT se compone de tres partes separadas por puntos (.):
+* Header: Contiene información sobre el tipo de token y el algoritmo de cifrado utilizado.
+* Payload: Contiene las declaraciones (claims) que se desean transmitir. Estas pueden ser información del usuario y metadatos relacionados.
+* Signature: Se utiliza para verificar que el mensaje no ha sido alterado. Se crea combinando el encabezado y la carga útil con una clave secreta usando el algoritmo especificado en el encabezado.
+
+### Ejemplo de Estructura
+** xxxxx.yyyyy.zzzzz **
+
+* **Header: { "alg": "HS256", "typ": "JWT" }**
+* **Payload: { "sub": "1234567890", "name": "John Doe", "iat": 1516239022 }**
+* **Signature**: Generada utilizando el algoritmo y la clave secreta.
