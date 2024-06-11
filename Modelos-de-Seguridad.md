@@ -1,9 +1,9 @@
 # Modelos de Seguridad
 ## Advanced Encryption Standard (AES)
-El Advanced Encryption Standard es un algoritmo de cifrado de clave simétrica que es utiliza ampliamente para asegurar datos sensibles. AES fue establecido como un estándar de cifrado por el Instituto Nacional de Estándares y Tecnología de los Estados Unidos en 2001. Este algoritmo es fundamental para la seguridad de los datos almacenados en nuestra aplicación. 
+El Advanced Encryption Standard es un algoritmo de cifrado de clave simétrica que es utiliza ampliamente para asegurar datos sensibles. AES fue establecido como un estándar de cifrado por el Instituto Nacional de Estándares y Tecnología de los Estados Unidos en 2001. AES se ha convertido en uno de los métodos de cifrado más utilizados para proteger datos sensibles en una amplia variedad de aplicaciones.
 
 ### Características de AES
-* Clave Simétrica: Utiliza la misma clave para cifrar y descifrar los datos.
+* Clave Simétrica: AES utiliza una clave simétrica, lo que significa que la misma clave se emplea tanto para cifrar como para descifrar la información. Esto requiere un manejo seguro de las claves para asegurar que solo las partes autorizadas tengan acceso a la clave de cifrado.
 * Longitud de Clave: Soporta claves de 128, 192 y 256 bits, siendo 256 bits la más segura.
 * Eficiencia: Ofrece un alto rendimiento tanto en hardware como en software.
 * Resistencia a Ataques: Es resistente a varios tipos de ataques criptográficos, incluyendo ataques de fuerza bruta.
@@ -35,3 +35,10 @@ Un JWT se compone de tres partes separadas por puntos (.):
 * **Header: { "alg": "HS256", "typ": "JWT" }**
 * **Payload: { "sub": "1234567890", "name": "John Doe", "iat": 1516239022 }**
 * **Signature**: Generada utilizando el algoritmo y la clave secreta.
+
+### Ventajas de Usar JWT
+* Compacto: Su tamaño reducido los hace ideales para ser enviados a través de URLs, headers HTTP o almacenamiento en HTML5 Web Storage.
+* Auto-contenido: Incluye toda la información necesaria sobre el usuario, eliminando la necesidad de múltiples consultas a la base de datos.
+* Seguro: La firma asegura la integridad de los datos y la autenticación de su origen.
+
+El uso de JSON Web Tokens en nuestra aplicación proporciona un método eficiente y seguro para la autenticación y autorización de solicitudes API. 
