@@ -19,5 +19,6 @@ Por último, en el entorno de reservaciones, tenemos lo siguiente:
 * editReservation: En este caso corresponde a un POST que permite hacer cambios en cualquier horario de reserva, lo que incluye la posibilidad de otorgarla a un usuario.
 * getReservationUser: Con el id de un usuario, proporciona un método GET para ver las reservas que tiene disponibles.
 * getReservationRest: Con el id de un restaurante, proporciona un método para obtener las horas disponibles o tomadas de un restaurante dado
+* getReservation: Sin condición alguna, retorna todas las reservaciones
 
 Con estos 8 métodos se genera el clúster de microservicios que posteriormente es desplegado en el frontend
